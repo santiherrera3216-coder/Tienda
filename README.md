@@ -1,2 +1,0 @@
-# Tienda
-Lápices de dibujo 
